@@ -1,6 +1,6 @@
 # E-commerce Conversion Funnel Analysis
 
-**Internship project:** SyntecxHub Project 1  
+**Internship project:** SyntecxHub Project 1
 **Dataset period:** 1–31 October 2025  
 **Tools:** Excel, SQL (SQLite-compatible), Python (Pandas/NumPy), Power BI (ready-to-build assets)
 
