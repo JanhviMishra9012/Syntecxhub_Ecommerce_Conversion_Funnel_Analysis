@@ -1,0 +1,5 @@
+Stage,Stage_Order,Sessions_Reached,Conversion_From_Previous,Dropoff_From_Previous,Dropoff_Rate
+Browse,1,10000,,,
+Add to Cart,2,7059,0.7059,2941.0,0.29410000000000003
+Checkout,3,3524,0.49922085281201306,3535.0,0.500779147187987
+Purchase,4,1080,0.3064699205448354,2444.0,0.6935300794551646

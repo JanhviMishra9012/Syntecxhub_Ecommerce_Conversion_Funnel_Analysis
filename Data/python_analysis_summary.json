@@ -1,0 +1,41 @@
+{
+  "rows": 21663,
+  "sessions": 10000,
+  "users": 10000,
+  "stage_counts": {
+    "Browse": 10000,
+    "Add to Cart": 7059,
+    "Checkout": 3524,
+    "Purchase": 1080
+  },
+  "transitions": [
+    {
+      "transition": "Browse -> Add to Cart",
+      "from_sessions": 10000,
+      "to_sessions": 7059,
+      "conversion_rate": 0.7059,
+      "dropoff_sessions": 2941,
+      "dropoff_rate": 0.2941
+    },
+    {
+      "transition": "Add to Cart -> Checkout",
+      "from_sessions": 7059,
+      "to_sessions": 3524,
+      "conversion_rate": 0.49922085281201306,
+      "dropoff_sessions": 3535,
+      "dropoff_rate": 0.500779147187987
+    },
+    {
+      "transition": "Checkout -> Purchase",
+      "from_sessions": 3524,
+      "to_sessions": 1080,
+      "conversion_rate": 0.3064699205448354,
+      "dropoff_sessions": 2444,
+      "dropoff_rate": 0.6935300794551645
+    }
+  ],
+  "overall_conversion": 0.108,
+  "total_revenue": 1176405.7800000003,
+  "average_purchase_revenue": 1089.2646111111114,
+  "currency": "unspecified dataset units"
+}

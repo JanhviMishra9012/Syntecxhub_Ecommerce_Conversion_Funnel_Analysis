@@ -1,0 +1,77 @@
+{
+  "project": "E-commerce Conversion Funnel Analysis",
+  "dataset_rows": 21663,
+  "sessions": 10000,
+  "unique_users": 10000,
+  "date_start": "2025-10-01 19:30:00",
+  "date_end": "2025-10-31 19:25:00",
+  "event_counts": {
+    "Browse": "10000",
+    "Add to Cart": "7059",
+    "Checkout": "3524",
+    "Purchase": "1080"
+  },
+  "funnel": [
+    {
+      "Funnel_Stage": "Browse",
+      "Sessions_Reached": 10000,
+      "Conversion_From_Previous": NaN,
+      "Dropoff_From_Previous": NaN,
+      "Dropoff_Rate": NaN,
+      "Overall_Conversion_From_Browse": 1.0
+    },
+    {
+      "Funnel_Stage": "Add to Cart",
+      "Sessions_Reached": 7059,
+      "Conversion_From_Previous": 0.7059,
+      "Dropoff_From_Previous": 2941.0,
+      "Dropoff_Rate": 0.29410000000000003,
+      "Overall_Conversion_From_Browse": 0.7059
+    },
+    {
+      "Funnel_Stage": "Checkout",
+      "Sessions_Reached": 3524,
+      "Conversion_From_Previous": 0.49922085281201306,
+      "Dropoff_From_Previous": 3535.0,
+      "Dropoff_Rate": 0.500779147187987,
+      "Overall_Conversion_From_Browse": 0.3524
+    },
+    {
+      "Funnel_Stage": "Purchase",
+      "Sessions_Reached": 1080,
+      "Conversion_From_Previous": 0.3064699205448354,
+      "Dropoff_From_Previous": 2444.0,
+      "Dropoff_Rate": 0.6935300794551646,
+      "Overall_Conversion_From_Browse": 0.108
+    }
+  ],
+  "overall_conversion": 0.108,
+  "total_purchase_revenue": 1176405.7800000003,
+  "average_purchase_revenue": 1089.2646111111114,
+  "median_purchase_revenue": 1099.83,
+  "max_purchase_revenue": 1998.51,
+  "min_purchase_revenue": 201.26,
+  "largest_absolute_dropoff_stage": "Add to Cart \u2192 Checkout",
+  "highest_rate_dropoff_stage": "Checkout \u2192 Purchase",
+  "quality": {
+    "missing_values": 0,
+    "exact_duplicate_rows": 0,
+    "invalid_sequences": 0,
+    "non_monotonic_session_timestamps": 0,
+    "max_users_per_session": 1,
+    "max_sessions_per_user": 1,
+    "sessions_with_multiple_values_by_attribute": {
+      "Device": 5604,
+      "Region": 6007,
+      "Channel": 6031,
+      "Product_Category": 6240
+    },
+    "sessions_with_multiple_values_by_attribute_pct": {
+      "Device": 56.04,
+      "Region": 60.07,
+      "Channel": 60.31,
+      "Product_Category": 62.4
+    }
+  },
+  "currency": "Not specified in source data. Revenue values are reported in dataset units."
+}
