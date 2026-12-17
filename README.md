@@ -19,15 +19,6 @@
 4. Bounce_Flag definition is not provided. It aligns with final session outcome in this extract and is not used as an independent bounce metric.
 5. Revenue currency is unspecified; amounts are called dataset units, not INR. Revenue is not profit.
 
-## Folder structure
-- `data/`: cleaned event rows, session summary, purchase events, daily trends and metrics.
-- `excel/`: final multi-sheet workbook with quality checks and definitions.
-- `sql/`: SQLite-compatible SQL analysis queries.
-- `python/`: reproducible Pandas analysis script and requirements.
-- `powerbi/`: DAX measures, theme JSON and dashboard build guide.
-- `report/`: full PDF report.
-- `visuals/`: dashboard preview PNG and interactive HTML preview.
-
 ## Reproduce Python analysis
 From this project folder:
 ```bash
@@ -40,5 +31,3 @@ Open Power BI Desktop, import `data/session_summary.csv`, `data/purchase_events.
 
 ## Suggested GitHub repository
 `Syntecxhub_Ecommerce_Conversion_Funnel_Analysis`
-
-Do not upload private internship communications or personal information. Review the internship submission rules before making the repository public.
